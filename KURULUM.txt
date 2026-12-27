@@ -1,0 +1,19 @@
+DEEZY BABA - KURULUM
+1) Bilgisayarda Node.js LTS kurulu olmalı: https://nodejs.org/
+2) Bu klasörü aç, klasörün adres çubuğuna cmd yazıp Enter'a bas.
+3) Sırayla çalıştır:
+   npm install
+   npm start
+4) Tarayıcıda http://localhost:3000 adresini aç.
+
+ARKADAŞLARLA ONLINE:
+Bu proje gerçek zamanlı odalar için Node.js sunucusu kullanır. Herkesin internetten bağlanması için bu klasörü Node.js destekleyen bir hostinge (Render, Railway vb.) dağıtıp verilen HTTPS adresini paylaşmalısın. Mikrofon kullanımı için HTTPS gereklidir. Yerel ağdaki localhost linki arkadaşlarına internet üzerinden çalışmaz.
+
+OYUN:
+- En fazla 5 oyuncu / oda.
+- Oda oluştur, 4 haneli kodu paylaş.
+- Oda sahibi MP3/WAV/OGG ses dosyası seçer.
+- Herkes orijinal sesi dinleyip mikrofonla taklit kaydı gönderir.
+- Oda sahibi taklitlere puan verir.
+- Tarayıcı mikrofon izni gerekir.
+Not: Bu ilk oynanabilir prototiptir. Kayıtlar yalnızca o anki oyun odasında aktarılır; kalıcı ses paketi kütüphanesi ve gelişmiş puanlama henüz eklenmedi.
