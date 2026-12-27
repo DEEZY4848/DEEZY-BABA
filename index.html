@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEEZY BABA</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="shell">
+<header><div class="mark">DB</div><div><h1>DEEZY BABA</h1><p>SESİ DUY. TAKLİT ET. PUANI KAP.</p></div><span class="online">● ONLINE PARTY</span></header>
+<section id="lobby" class="panel">
+<h2>Oyuna katıl</h2><label>Oyuncu adı<input id="name" maxlength="16" placeholder="Örn. Deezy"></label>
+<div class="actions"><button id="create" class="primary">Oda oluştur</button><div class="join"><input id="roomCode" maxlength="4" placeholder="ODA KODU"><button id="join">Katıl</button></div></div>
+<p class="hint">Bir odada en fazla 5 oyuncu. Oda kodunu arkadaşlarınla paylaş.</p><p id="error" class="error"></p>
+</section>
+<section id="game" class="hidden">
+<div class="topline"><div>ODA <strong id="codeLabel">----</strong></div><button id="copy">Kodu kopyala</button><div id="roundLabel">Tur 0</div></div>
+<div class="columns"><section class="panel players"><h2>Oyuncular <small id="count">0/5</small></h2><ol id="players"></ol></section>
+<section class="panel play"><div id="waiting">
+<h2>Hazır mısınız?</h2><p>Oda sahibi bir ses seçip turu başlatır. Herkes aynı sesi dinler ve taklit kaydını gönderir.</p>
+<div id="hostTools" class="hidden"><label class="upload">Ses dosyası seç (MP3 / WAV / OGG)<input id="clipFile" type="file" accept="audio/*"></label><button id="start" class="primary" disabled>Ses turunu başlat</button></div>
+<p id="hostNote" class="hint"></p></div>
+<div id="active" class="hidden"><h2>Taklit zamanı!</h2><div class="soundbox"><span>ORİJİNAL SES</span><audio id="original" controls></audio></div>
+<p id="clipName"></p><button id="record" class="primary">● Kayda başla</button><button id="stop" class="hidden">Kaydı bitir ve gönder</button><p id="recordState" class="hint">Mikrofon izni isteyeceğiz; yalnızca kayıt düğmesine basınca.</p>
+<h3>Gönderilen taklitler</h3><div id="takes"></div><div id="judge" class="hidden"><p>En iyi taklidi seçip puan ver:</p><div id="awardList"></div><button id="finish">Turu puansız bitir</button></div></div></section></div>
+</section><footer>DEEZY BABA · Arkadaşlarınla ses taklidi partisi</footer></main><script src="/socket.io/socket.io.js"></script><script src="app.js"></script></body></html>
